@@ -1,0 +1,155 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\huynh\\source\\repos\\HikeManagmentApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2F4C7479-39B8-48AE-956B-505A5C9FAC48}|HikeManagmentApp\\HikeManagmentApp.csproj|c:\\users\\huynh\\source\\repos\\hikemanagmentapp\\hikemanagmentapp\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{2F4C7479-39B8-48AE-956B-505A5C9FAC48}|HikeManagmentApp\\HikeManagmentApp.csproj|solutionrelative:hikemanagmentapp\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F4C7479-39B8-48AE-956B-505A5C9FAC48}|HikeManagmentApp\\HikeManagmentApp.csproj|c:\\users\\huynh\\source\\repos\\hikemanagmentapp\\hikemanagmentapp\\hikelist.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2F4C7479-39B8-48AE-956B-505A5C9FAC48}|HikeManagmentApp\\HikeManagmentApp.csproj|solutionrelative:hikemanagmentapp\\hikelist.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F4C7479-39B8-48AE-956B-505A5C9FAC48}|HikeManagmentApp\\HikeManagmentApp.csproj|c:\\users\\huynh\\source\\repos\\hikemanagmentapp\\hikemanagmentapp\\hike.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2F4C7479-39B8-48AE-956B-505A5C9FAC48}|HikeManagmentApp\\HikeManagmentApp.csproj|solutionrelative:hikemanagmentapp\\hike.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F4C7479-39B8-48AE-956B-505A5C9FAC48}|HikeManagmentApp\\HikeManagmentApp.csproj|c:\\users\\huynh\\source\\repos\\hikemanagmentapp\\hikemanagmentapp\\hikelist.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{2F4C7479-39B8-48AE-956B-505A5C9FAC48}|HikeManagmentApp\\HikeManagmentApp.csproj|solutionrelative:hikemanagmentapp\\hikelist.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F4C7479-39B8-48AE-956B-505A5C9FAC48}|HikeManagmentApp\\HikeManagmentApp.csproj|c:\\users\\huynh\\source\\repos\\hikemanagmentapp\\hikemanagmentapp\\appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{2F4C7479-39B8-48AE-956B-505A5C9FAC48}|HikeManagmentApp\\HikeManagmentApp.csproj|solutionrelative:hikemanagmentapp\\appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F4C7479-39B8-48AE-956B-505A5C9FAC48}|HikeManagmentApp\\HikeManagmentApp.csproj|c:\\users\\huynh\\source\\repos\\hikemanagmentapp\\hikemanagmentapp\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2F4C7479-39B8-48AE-956B-505A5C9FAC48}|HikeManagmentApp\\HikeManagmentApp.csproj|solutionrelative:hikemanagmentapp\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\huynh\\AppData\\Local\\Temp\\VSGeneratedDocuments\\4ca43bb9-bc1e-7f5e-1363-3cb56ad675df\\HikeManagmentApp.HikeList.WinRTVtable.g.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F4C7479-39B8-48AE-956B-505A5C9FAC48}|HikeManagmentApp\\HikeManagmentApp.csproj|c:\\users\\huynh\\source\\repos\\hikemanagmentapp\\hikemanagmentapp\\mysqlitedatabase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2F4C7479-39B8-48AE-956B-505A5C9FAC48}|HikeManagmentApp\\HikeManagmentApp.csproj|solutionrelative:hikemanagmentapp\\mysqlitedatabase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{269a02dc-6af8-11d3-bdc4-00c04f688e50}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "HikeList.xaml",
+              "DocumentMoniker": "C:\\Users\\huynh\\source\\repos\\HikeManagmentApp\\HikeManagmentApp\\HikeList.xaml",
+              "RelativeDocumentMoniker": "HikeManagmentApp\\HikeList.xaml",
+              "ToolTip": "C:\\Users\\huynh\\source\\repos\\HikeManagmentApp\\HikeManagmentApp\\HikeList.xaml",
+              "RelativeToolTip": "HikeManagmentApp\\HikeList.xaml",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAABoAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2023-11-16T13:05:24.012Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\huynh\\source\\repos\\HikeManagmentApp\\HikeManagmentApp\\App.xaml.cs",
+              "RelativeDocumentMoniker": "HikeManagmentApp\\App.xaml.cs",
+              "ToolTip": "C:\\Users\\huynh\\source\\repos\\HikeManagmentApp\\HikeManagmentApp\\App.xaml.cs",
+              "RelativeToolTip": "HikeManagmentApp\\App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2023-11-16T10:59:19.398Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Hike.cs",
+              "DocumentMoniker": "C:\\Users\\huynh\\source\\repos\\HikeManagmentApp\\HikeManagmentApp\\Hike.cs",
+              "RelativeDocumentMoniker": "HikeManagmentApp\\Hike.cs",
+              "ToolTip": "C:\\Users\\huynh\\source\\repos\\HikeManagmentApp\\HikeManagmentApp\\Hike.cs",
+              "RelativeToolTip": "HikeManagmentApp\\Hike.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAgwBEAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2023-11-16T10:56:25.088Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AppShell.xaml",
+              "DocumentMoniker": "C:\\Users\\huynh\\source\\repos\\HikeManagmentApp\\HikeManagmentApp\\AppShell.xaml",
+              "RelativeDocumentMoniker": "HikeManagmentApp\\AppShell.xaml",
+              "ToolTip": "C:\\Users\\huynh\\source\\repos\\HikeManagmentApp\\HikeManagmentApp\\AppShell.xaml",
+              "RelativeToolTip": "HikeManagmentApp\\AppShell.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2023-11-16T12:59:23.689Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainPage.xaml",
+              "DocumentMoniker": "C:\\Users\\huynh\\source\\repos\\HikeManagmentApp\\HikeManagmentApp\\MainPage.xaml",
+              "RelativeDocumentMoniker": "HikeManagmentApp\\MainPage.xaml",
+              "ToolTip": "C:\\Users\\huynh\\source\\repos\\HikeManagmentApp\\HikeManagmentApp\\MainPage.xaml*",
+              "RelativeToolTip": "HikeManagmentApp\\MainPage.xaml*",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAAA4AAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2023-11-16T10:53:44.421Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HikeList.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\huynh\\source\\repos\\HikeManagmentApp\\HikeManagmentApp\\HikeList.xaml.cs",
+              "RelativeDocumentMoniker": "HikeManagmentApp\\HikeList.xaml.cs",
+              "ToolTip": "C:\\Users\\huynh\\source\\repos\\HikeManagmentApp\\HikeManagmentApp\\HikeList.xaml.cs",
+              "RelativeToolTip": "HikeManagmentApp\\HikeList.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2023-11-16T13:05:25.827Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "HikeManagmentApp.HikeList.WinRTVtable.g.cs",
+              "DocumentMoniker": "C:\\Users\\huynh\\AppData\\Local\\Temp\\VSGeneratedDocuments\\4ca43bb9-bc1e-7f5e-1363-3cb56ad675df\\HikeManagmentApp.HikeList.WinRTVtable.g.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\AppData\\Local\\Temp\\VSGeneratedDocuments\\4ca43bb9-bc1e-7f5e-1363-3cb56ad675df\\HikeManagmentApp.HikeList.WinRTVtable.g.cs",
+              "ToolTip": "HikeManagmentApp.HikeList.WinRTVtable.g.cs [generated by Generator.WinRTAotSourceGenerator]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "OverriddenToolTip": "HikeManagmentApp.HikeList.WinRTVtable.g.cs [generated by Generator.WinRTAotSourceGenerator]",
+              "WhenOpened": "2025-04-22T08:41:01.936Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MySQLiteDatabase.cs",
+              "DocumentMoniker": "C:\\Users\\huynh\\source\\repos\\HikeManagmentApp\\HikeManagmentApp\\MySQLiteDatabase.cs",
+              "RelativeDocumentMoniker": "HikeManagmentApp\\MySQLiteDatabase.cs",
+              "ToolTip": "C:\\Users\\huynh\\source\\repos\\HikeManagmentApp\\HikeManagmentApp\\MySQLiteDatabase.cs",
+              "RelativeToolTip": "HikeManagmentApp\\MySQLiteDatabase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADIAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2023-11-16T13:09:42.931Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

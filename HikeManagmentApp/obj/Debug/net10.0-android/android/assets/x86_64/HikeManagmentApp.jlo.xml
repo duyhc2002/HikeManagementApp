@@ -1,0 +1,15 @@
+<api>
+  <jcw-types>
+    <type name="MainActivity" package="crc648080f793191c7931" application_java_class="android.app.Application" mono_runtime_initialization="mono.MonoPackageManager.LoadApplication (context);" extends_type="crc6488302ad6e9e4df1a.MauiAppCompatActivity" partial_assembly_qualified_name="HikeManagmentApp.MainActivity, HikeManagmentApp">
+      <constructors>
+        <constructor name="MainActivity" method="n_.ctor:()V:" jni_signature="()V" managed_parameters="" retval="void" is_dynamically_registered="True" />
+        <constructor name="MainActivity" method="n_.ctor:(I)V:" jni_signature="(I)V" managed_parameters="System.Int32, System.Private.CoreLib" params="int p0" retval="void" is_dynamically_registered="True" super_call="p0" activate_call="p0" />
+      </constructors>
+    </type>
+    <type name="MainApplication" package="crc648080f793191c7931" application_java_class="android.app.Application" mono_runtime_initialization="mono.MonoPackageManager.LoadApplication (context);" extends_type="crc6488302ad6e9e4df1a.MauiApplication" is_application="True" partial_assembly_qualified_name="HikeManagmentApp.MainApplication, HikeManagmentApp" application_constructor="MainApplication" />
+  </jcw-types>
+  <acw-types partial-assembly-name="HikeManagmentApp" module-name="HikeManagmentApp.dll">
+    <type assembly-qualified-name="HikeManagmentApp.MainActivity, HikeManagmentApp, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" compat-jni-name="hikemanagmentapp.MainActivity" java-key="crc648080f793191c7931.MainActivity" managed-key="HikeManagmentApp.MainActivity" partial-assembly-qualified-name="HikeManagmentApp.MainActivity, HikeManagmentApp" />
+    <type assembly-qualified-name="HikeManagmentApp.MainApplication, HikeManagmentApp, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" compat-jni-name="hikemanagmentapp.MainApplication" java-key="crc648080f793191c7931.MainApplication" managed-key="HikeManagmentApp.MainApplication" partial-assembly-qualified-name="HikeManagmentApp.MainApplication, HikeManagmentApp" />
+  </acw-types>
+</api>

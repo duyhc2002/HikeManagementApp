@@ -1,0 +1,1 @@
+C:\Users\huynh\source\repos\HikeManagmentApp\HikeManagmentApp\HikeManagmentApp.csproj;x64
